@@ -1,4 +1,6 @@
-## [Home](Home)
+# - [Home](Home)
 
-**Week 1**
-    - [Debrief](Debrief)
+- [Intro](Intro)
+- [Research](Research)
+- [Logbook](Logbook)
+

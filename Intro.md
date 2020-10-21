@@ -13,3 +13,4 @@ Get intresting insights by exploring data about car parking in different cities 
 # Functional Programming
 
 In functional programming we'll learn to create visualisations from data, and how to clean and transform data. The first dataset that is be used for this exercise is a collection of survey data filled in by students from this course.
+

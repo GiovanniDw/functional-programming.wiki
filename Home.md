@@ -1,7 +1,6 @@
 ### Welcome to the functional-programming wiki!
 
-This wiki will contain my process & research for the course Functional Programming
-Functional Programming is part of the [Tech-Track](https://github.com/cmda-tt/course-20-21)
+This wiki will contain my process & research of the course [Functional Programming](https://cmda-tt.github.io/course-20-21/courses/functional-programming/). This course is part of the [Tech-Track](https://cmda-tt.github.io/course-20-21/) given at CMDA
 
 ### Deliverables
 
@@ -13,4 +12,7 @@ Functional Programming is part of the [Tech-Track](https://github.com/cmda-tt/co
 
 # Table of Contents
 
-- [Debrief](Debrief)
+- [Intro](Intro)
+- [Research](Research)
+- [Logbook](Logbook)
+
