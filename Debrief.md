@@ -9,3 +9,5 @@ During the Tech-Track we will be working for 'De Volkskrant'. A dutch newspaper 
 You will be working with a number of datasets to do preliminary research / exploration about a topic that journalists might write an article about. During the tech-track you will regularly have to show your work to the client. They will also give workshops on processing data into an article.
 
 ## Debrief
+
+Get intresting insights by exploring data about car parking in different cities in The Netherlands. Visualise these intresting insights using D3js. 
