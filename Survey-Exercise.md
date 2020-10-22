@@ -4,7 +4,7 @@ For this exersize we had to clean our own survey data. This data was collected a
 
 # Getting the Data
 
-In my first try to log the data, I tried to open a local folder in the browser and used the `fetch()` method.
+In my first attempt to log the data to the console, I tried to open the local folder in the browser and used the `fetch()` API method.
 
 ## First attempt
 
@@ -58,6 +58,7 @@ getData = (data) => {
 getData(data);
 
 ```
+Get the response status
 
 ```javascript
 status = (response) => {
@@ -70,14 +71,64 @@ status = (response) => {
 };
 ```
 
+Read the JSON response
+
 ```javascript
 json = (response) => {
  return response.json();
 };
 ```
 
+### Improvements
+
+I've rewrote some functions to improve reusability.  
+And changed function names to match the functionality.
+
+```javascript
+const data = '../data/Survey_Information_Design_clean-parsed.json';
+
+fetchJSON = (data) => {
+    fetch(data)
+  .then(responseStatus)
+  .then(readResponseJSON)
+  .then(logResult)
+  .catch((error) => {
+   console.error('nope' + error);
+  });
+}
+```
+
+Get Response Status
+
+```javascript
+responseStatus = (response) => {
+    if (response.status >= 200 && response.status < 300) {
+        console.log(response)
+  return Promise.resolve(response);
+ } else {
+  return Promise.reject(new Error(response.statusText));
+ }
+}
+```
+
+Read the response
+
+```javascript
+readResponseJSON = (response) => {
+ return response.json();
+}
+```
+
+log the results to the console.
+
+```javascript
+logResult = (result) => {
+    console.log(result)
+}
+```
+
 ## Output
 
-```
+```console
 Request succeeded with JSON response `Objects`
 ```
