@@ -13,8 +13,8 @@ This wiki will contain my process & research of the course [Functional Programmi
 # Table of Contents
 
 - [Intro](Intro)
-- [Survey Exercise](Survey_Excercise)
-  - [About the Exercise](Survey_Excercise#about-the-exercise)
-  - [Getting the Data](Survey_Excercise#getting-the-data)
+- [Survey Exercise](Survey-Excercise)
+  - [About the Exercise](Survey-Excercise#about-the-exercise)
+  - [Getting the Data](Survey-Excercise#getting-the-data)
 - [Logbook](Logbook)
 
