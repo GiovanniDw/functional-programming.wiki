@@ -34,4 +34,6 @@ Tutorials volgen
 
 
 # 22 Oktober
-My day 
+
+String of numbers transformed to numbers
+calc siblings
