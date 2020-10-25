@@ -1,12 +1,26 @@
-# About the Exercise
+# The Survey Exercise
 
+*Table of Contents*
+
+- [The Survey Exercise](#the-survey-exercise)
+  - [About this exercise](#about-this-exercise)
+  - [Getting the Data](#getting-the-data)
+    - [First attempt](#first-attempt)
+    - [Callbacks](#callbacks)
+      - [Improvements](#improvements)
+  - [Manipulate The Data](#manipulate-the-data)
+    - [Calculate Siblings](#calculate-siblings)
+  - [Find Answers per Column name](#find-answers-per-column-name)
+    - [Format Date](#format-date)
+
+## About this exercise
 For this exersize we had to clean our own survey data. This data was collected at the start of the course, and was stored in a CSV file. This CSV file was cleaned and parsed into a JSON file by [Jonah](https://github.com/theonejonahgold), Thanks for sharing!
 
-# Getting the Data
+## Getting the Data
 
 In my first attempt to log the data to the console, I tried to open the local folder in the browser and used the `fetch()` API method.
 
-## First attempt
+### First attempt
 
 ```javascript
 fetch('../data/survey_id.json')
@@ -37,12 +51,11 @@ For easy use I've added `live-server` to my start script.
 The server will start by running the command: `$ npm start` in the terminal.
 The JSON data is now logged to the console.
 
-## Callbacks
+### Callbacks
 
 For better readability of the code i rewrote the code adding some callbacks
 
 ```javascript
-
 const data = '../data/survey_id.json';
 getData = (data) => {
  fetch(data)
@@ -56,8 +69,8 @@ getData = (data) => {
   });
 };
 getData(data);
-
 ```
+
 Get the response status
 
 ```javascript
@@ -79,7 +92,7 @@ json = (response) => {
 };
 ```
 
-### Improvements
+#### Improvements
 
 I've rewrote some functions to improve reusability.  
 And changed function names to match the functionality.
@@ -88,27 +101,27 @@ And changed function names to match the functionality.
 const data = '../data/Survey_Information_Design_clean-parsed.json';
 
 fetchJSON = (data) => {
-    fetch(data)
+ fetch(data)
   .then(responseStatus)
   .then(readResponseJSON)
   .then(logResult)
   .catch((error) => {
    console.error('nope' + error);
   });
-}
+};
 ```
 
 Get Response Status
 
 ```javascript
 responseStatus = (response) => {
-    if (response.status >= 200 && response.status < 300) {
-        console.log(response)
+ if (response.status >= 200 && response.status < 300) {
+  console.log(response);
   return Promise.resolve(response);
  } else {
   return Promise.reject(new Error(response.statusText));
  }
-}
+};
 ```
 
 Read the response
@@ -116,19 +129,101 @@ Read the response
 ```javascript
 readResponseJSON = (response) => {
  return response.json();
-}
+};
 ```
 
 log the results to the console.
 
 ```javascript
 logResult = (result) => {
-    console.log(result)
+ console.log(result);
+};
+```
+
+## Manipulate The Data
+
+### Calculate Siblings
+
+I tried to calculate the amount of siblings an object has by combining the amount of brothers & sisters.
+
+```javascript
+calcSiblings = (result) => {
+ let siblings = [];
+ for (let i = 0; i < result.length; i++) {
+  let getBrothers = result[i].hoeveelheidBroers;
+  let getSisters = result[i].hoeveelheidZussen;
+  siblings.push(getBrothers + getSisters);
+ }
+ console.log(siblings);
+ return;
+};
+```
+
+The output of this method wasn't correct because 2 strings of numbers being added together.
+
+Example:
+
+```javascript
+"2" + "1" = "21"
+```
+
+To Fix this problem I had to write a function to convert number properties inside a string to a number property.
+
+```javascript
+stringToNumber = (results) => {
+ console.log('str to nm');
+ console.log(results);
+ for (let i = 0; i < results.length; i++) {
+  let obj = results[i];
+  for (let prop in obj) {
+   if (obj.hasOwnProperty(prop) && !isNaN(obj[prop])) {
+    obj[prop] = +obj[prop];
+   }
+  }
+ }
+ return results;
+};
+```
+
+## Find Answers per Column name
+
+To get all the answers per column name i wrote this function:
+
+```javascript
+getAnswersByColName = (results, colName) => {
+    if (results.length < 1) {
+        console.log("No Items in result")   
+        return
+    }
+    let resultByColName = []
+    for (result of results) {
+        resultByColName.push(result[colName])
+    }
+    return resultByColName
 }
 ```
 
-## Output
+### Format Date
 
-```console
-Request succeeded with JSON response `Objects`
+For some questions in the survey it was necessary to enter a date. When I tried to calculate the age from a birthday `string` I found out that javascript couldn't read the `dd-mm-yyyy` date format.
+
+To read these dates correctly the format had to be changed this function was my attempt to fix the problem:
+
+```javascript
+  convertDateString = (date) => {
+    let convertedDates = [];
+    date.forEach(dateString => {
+        let dateParts = dateString.split('-');
+        let dateObj = new Date(+dateParts[2], dateParts[1] - 1, +dateParts[0]);
+        convertedDates.push(dateObj.toString())
+    });
+    return convertedDates
+}
+```
+
+Input: `"13-01-1994"` Output: `Thu Jan 13 1994 00:00:00 GMT+0100 (CET)`
+
+I tried to format the dat
+```javascript 
+
 ```

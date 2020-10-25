@@ -37,3 +37,6 @@ Tutorials volgen
 
 String of numbers transformed to numbers
 calc siblings
+
+
+# 23 Oktober
