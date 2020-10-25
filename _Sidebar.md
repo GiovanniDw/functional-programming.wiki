@@ -1,13 +1,13 @@
 # [Home](Home)
 
-## [Intro](Intro)
+**[Intro](Intro)**
 
 - [The Assignment](Intro#the-assignment)
   - [Brief](Intro#brief)
   - [Debrief](Intro#debrief)
   - [Functional Programming](Intro#functional-programming)
 
-## [Survey Exercise](Survey-Exercise)
+**[Survey Exercise](Survey-Exercise)**
 
 - [About the exercise](Survey-Exercise#about-the-exercise)
 - [Getting the Data](Survey-Exercise#getting-the-data)
