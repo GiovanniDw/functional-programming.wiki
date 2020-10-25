@@ -3,17 +3,18 @@
 *Table of Contents*
 
 - [The Survey Exercise](#the-survey-exercise)
-  - [About this exercise](#about-this-exercise)
+  - [About the exercise](#about-the-exercise)
   - [Getting the Data](#getting-the-data)
     - [First attempt](#first-attempt)
-    - [Callbacks](#callbacks)
+    - [Next Step](#next-step)
       - [Improvements](#improvements)
+    - [Final version](#final-version)
   - [Manipulate The Data](#manipulate-the-data)
     - [Calculate Siblings](#calculate-siblings)
   - [Find Answers per Column name](#find-answers-per-column-name)
     - [Format Date](#format-date)
 
-## About this exercise
+## About the exercise
 For this exersize we had to clean our own survey data. This data was collected at the start of the course, and was stored in a CSV file. This CSV file was cleaned and parsed into a JSON file by [Jonah](https://github.com/theonejonahgold), Thanks for sharing!
 
 ## Getting the Data
@@ -51,7 +52,7 @@ For easy use I've added `live-server` to my start script.
 The server will start by running the command: `$ npm start` in the terminal.
 The JSON data is now logged to the console.
 
-### Callbacks
+### Next Step
 
 For better readability of the code i rewrote the code adding some callbacks
 
@@ -139,6 +140,10 @@ logResult = (result) => {
  console.log(result);
 };
 ```
+
+### Final version
+
+
 
 ## Manipulate The Data
 

@@ -10,8 +10,6 @@ This wiki will contain my process & research of the course [Functional Programmi
   - [Getting the Data](Survey-Exercise#getting-the-data)
 - [Logbook](Logbook)
 
----
-
 ## Deliverables
 
 - [x] A repo with the name 'functional-programming' on Github
