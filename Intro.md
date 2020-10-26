@@ -8,7 +8,9 @@ You will be working with a number of datasets to do preliminary research / explo
 
 ## Debrief
 
-Get intresting insights by exploring data about car parking in different cities in The Netherlands. Visualise these intresting insights using D3js.
+Visualise intresting insights about how The Netherlands deals with cars in different regions.
+Find these insignts by exploring the datasets provided by [opendata.rdw.nl](https://opendata.rdw.nl).
+Adjust this data so that it can be used for visualisation.
 
 ## Functional Programming
 

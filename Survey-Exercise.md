@@ -1,5 +1,7 @@
 # The Survey Exercise
 
+> Before we started using the data from the opendata.rdw.nl, we had to do an exercise to process the data from the survey
+
 *Table of Contents*
 
 - [The Survey Exercise](#the-survey-exercise)
@@ -15,6 +17,7 @@
     - [Format Date](#format-date)
 
 ## About the exercise
+
 For this exersize we had to clean our own survey data. This data was collected at the start of the course, and was stored in a CSV file. This CSV file was cleaned and parsed into a JSON file by [Jonah](https://github.com/theonejonahgold), Thanks for sharing!
 
 ## Getting the Data
