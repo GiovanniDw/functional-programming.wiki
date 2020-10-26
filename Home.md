@@ -6,12 +6,22 @@ This wiki will contain my process & research for this course.
 
 ## The Contents of this Wiki
 
+### Project
+
 - [Intro](Intro)
 - [Concept](Concept) 
+
+### Data
+
 - [Survey Exercise](Survey-Exercise)
   - [About the Exercise](Survey-Exercise#about-the-exercise)
   - [Getting the Data](Survey-Exercise#getting-the-data)
+  - [Manipulate The Data](Survey-Exercise#manipulate-the-data)
+
+### Logbook
+
 - [Logbook](Logbook)
+
 
 ## Deliverables
 
@@ -19,4 +29,3 @@ This wiki will contain my process & research for this course.
 - [ ] A readme that describes your work to others
 - [ ] A wiki which documents your process (what did you do, what did you learn, which functional patterns did you apply, etc.)
 - [ ] Code which cleans data with functional patterns. Describe the patterns used in the wiki.
-
