@@ -9,15 +9,16 @@
 ## Research
 
 ### Mindmaps
-<details>
+<details align="left">
   <summary><strong>Stakeholders</strong></summary>
-<img src="assets/stakeholders.jpg" width="500">
-  </details>
-![Stakeholders](assets/stakeholders.jpg)
+    <img src="assets/stakeholders.jpg">
+</details>
 
-### Mindmap
+<details align="right">
+  <summary><strong>Auto's in de Stad</strong></summary>
+    <img src="assets/mindmap.jpg">
+</details>
 
-![mindmap](assets/mindmap.jpg)
 
 ### Research questions
 
