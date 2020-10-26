@@ -41,28 +41,16 @@
 ### Intresting opendata.rdw.nl datasets
 
 - [Registraties vanaf 2010](https://dev.socrata.com/foundry/opendata.rdw.nl/3qi2-dn94)
-`Kenteken Regristraties vanaf 2010`
-
+  - Kenteken Regristraties vanaf 2010
 - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
-
-`GEO Data laag met Parkeer Garage locaties.`
-
+  - GEO Data laag met Parkeer Garage locaties.    
 - [Geo Carpool](https://opendata.rdw.nl/Parkeren/GEO-Carpool/9c54-cmfx)
-
-`GEO Data laag met Carpool locaties.`
-
+  - GEO Data laag met Carpool locaties.
 - [GEO PenR](https://opendata.rdw.nl/Parkeren/GEO-PenR/6wzd-evwu)
-
-`GEO Data laag met Park en Ride locaties.`
-
+  - GEO Data laag met Park en Ride locaties.
 - [Open Data Parkeren: GEBIED REGELING](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED-REGELING/qtex-qwd8)
-
-`Regeling of regelingen die op een gebied van toepassing zijn. Op een bepaald moment is op één gebied maar één regeling van toepassing, maar de regeling die van toepassing is op een gebied, kan periodiek veranderen`
-
+  - Regeling of regelingen die op een gebied van toepassing zijn. Op een bepaald moment is op één gebied maar één regeling van toepassing, maar de regeling die van toepassing is op een gebied, kan periodiek veranderen`
 - [Open Data Parkeren: GEBRUIKSDOEL](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)
-
-`Een voertuiggerelateerde gereguleerde bestemming van een gebied. Voorbeelden: betaald parkeren, vergunning, blauwe zone, etc.`
-
+  - Een voertuiggerelateerde gereguleerde bestemming van een gebied. Voorbeelden: betaald parkeren, vergunning, blauwe zone, etc.
 - [Open Data Parkeren: TARIEFBEREKENING](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)
-
-`De berekeningswijze waarmee het bedrag van een recht wordt bepaald. Elke gebiedsbeheerder kan zijn eigen voorgedefinieerde tarieven aanleggen.`
+  - De berekeningswijze waarmee het bedrag van een recht wordt bepaald. Elke gebiedsbeheerder kan zijn eigen voorgedefinieerde tarieven aanleggen.
