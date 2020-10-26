@@ -5,33 +5,27 @@
     - readme
     - Wiki
 
-- Created Repo
-- Created wiki
 - Cloned Repo & Wiki to local machine
-- 
 
 # 20 Oktober
-*Wat heb ik gedaan?*
+
 - Edit 
   - readme
   - Wiki
 
-
-
 Github bijgewerkt
 Briefing in wiki gezet
-json import met server
+
+import json data from html
 
 Whats Next?
 Checkenn welke data opschonen
 Data inladen
-Opgeschoonde data in nieuwe file
-Tutorials volgen
 
+# 21 Oktober
 
-# 21 Oktober 
-
-
+Setup `live-server` for `fetch()` to work.
+survey.json file logged to the console using the the `fetch()` API. 
 
 # 22 Oktober
 
@@ -40,3 +34,11 @@ calc siblings
 
 
 # 23 Oktober
+
+Convert dates to be usable with javascript.
+Changed values of IntrovertOfExtrovert. 
+
+# 26 Oktober
+
+Research about the subject and setting up a research question.
+Analise the data profided by opendata.rdw.nl
