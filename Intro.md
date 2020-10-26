@@ -8,9 +8,8 @@ You will be working with a number of datasets to do preliminary research / explo
 
 ## Debrief
 
-Visualise intresting insights about how The Netherlands deals with cars in different regions.
+Visualise intresting insights about how The Netherlands deals with cars in different regions. Research data about parkinglots and parkingspaces, look for changes about this subject and compare differences for time, location and/or prices.  
 Find these insignts by exploring the datasets provided by [opendata.rdw.nl](https://opendata.rdw.nl).
-Adjust this data so that it can be used for visualisation.
 
 ## Functional Programming
 

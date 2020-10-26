@@ -1,15 +1,20 @@
 # De auto in de stad
 
-> The car in the city
+Visualise intresting insights about how The Netherlands deals with cars in different regions. Research data about parkinglots and parkingspaces, look for changes about this subject and compare differences for time, location and/or prices.  
+Find these insignts by exploring the datasets provided by [opendata.rdw.nl](https://opendata.rdw.nl).
 
 ## Creating a Concept
 
-> Visualise intresting insights about how The Netherlands deals with cars in different regions. Find these insignts by exploring the datasets provided by [opendata.rdw.nl](https://opendata.rdw.nl).
+### Research
 
-## Research
-> To get a 
+- Data over parkeerplaatsen & Parkeergarages
+- Cijvers over prijzen
+- Verschil in prijzen
+- Verschillen tussen locaties
+- Verschillen in prijzen
 
 ### Mindmaps
+
 <details float="left">
   <summary>Stakeholders</summary>
     <img src="assets/stakeholders.jpg">
@@ -20,7 +25,6 @@
     <img src="assets/mindmap.jpg">
 </details>
 
-
 ### Intresting Subjects
 
 - Parkeeren
@@ -30,7 +34,7 @@
     - Verschil in steden/dorpen?
   - Parkeerkosten
 
-- Millieu(zone?)
+- Milieu(zone?)
   - Uitstoot
     - Waar heeft uitstoot invloed op?
     - Verschil door corona
@@ -54,3 +58,5 @@
   - Een voertuiggerelateerde gereguleerde bestemming van een gebied. Voorbeelden: betaald parkeren, vergunning, blauwe zone, etc.
 - [Open Data Parkeren: TARIEFBEREKENING](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)
   - De berekeningswijze waarmee het bedrag van een recht wordt bepaald. Elke gebiedsbeheerder kan zijn eigen voorgedefinieerde tarieven aanleggen.
+
+### Research Question

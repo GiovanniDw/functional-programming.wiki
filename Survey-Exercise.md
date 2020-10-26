@@ -11,6 +11,10 @@
     - [Next Step](#next-step)
       - [Improvements](#improvements)
     - [Final version](#final-version)
+  - [Cleaning The Data](#cleaning-the-data)
+    - [Get data by column name](#get-data-by-column-name)
+      - [Clean date string](#clean-date-string)
+      - [Get data by c](#get-data-by-c)
   - [Manipulate The Data](#manipulate-the-data)
     - [Calculate Siblings](#calculate-siblings)
   - [Find Answers per Column name](#find-answers-per-column-name)
@@ -146,7 +150,66 @@ logResult = (result) => {
 
 ### Final version
 
+## Cleaning The Data
 
+### Get data by column name
+
+To clean data by column name I had to find all the answers per column name. To do this i wrote this function.
+
+```javascript
+function getAnswersByColName(results, colName) {
+ if (results.length < 1) {
+  console.log('No Items in result');
+  return;
+ }
+ let resultByColName = [];
+ for (result of results) {
+  resultByColName.push(result[colName]);
+ }
+ return resultByColName;
+};
+```
+
+#### Clean date string
+
+Date Strings: `"geboortedatum"` & `"tijdreisJaar"`
+
+```javascript
+function transformDates(results) {
+ console.log('Transform date function');
+ let getDates = getAnswersByColName(results, 'tijdreisJaar');
+ console.log(getDates);
+ let newDates = formatDateString(getDates);
+ console.log(newDates);
+ return results;
+};
+
+```
+
+```javascript
+function formatDateString(date) {
+ let convertedDates = [];
+ date.forEach((dateString) => {
+  if (dateString) {
+   let dateParts = dateString
+    .replaceAll('-', '/')
+    .split('/');
+   let dateObj = new Date(
+    +dateParts[2],
+    dateParts[1] - 1,
+    +dateParts[0]
+   );
+   convertedDates.push(dateObj.toString());
+  }
+  
+ });
+ console.log(convertedDates);
+ return convertedDates;
+};
+
+```
+
+#### Get data by c
 
 ## Manipulate The Data
 
@@ -200,7 +263,7 @@ To get all the answers per column name i wrote this function:
 ```javascript
 getAnswersByColName = (results, colName) => {
     if (results.length < 1) {
-        console.log("No Items in result")   
+        console.log("No Items in result")
         return
     }
     let resultByColName = []
@@ -232,6 +295,7 @@ To read these dates correctly the format had to be changed this function was my 
 Input: `"13-01-1994"` Output: `Thu Jan 13 1994 00:00:00 GMT+0100 (CET)`
 
 I tried to format the dat
-```javascript 
+
+```javascript
 
 ```
