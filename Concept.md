@@ -18,5 +18,16 @@
 
 ## Research questions
 
-Hoe modern zijn parkeergarages?
-  -  _Verschil in steden_
+- Parkeeren
+  - Garages
+    - Moderner geworden?
+    - Wat is de vooruitgang?
+    - Verschil in steden/dorpen?
+  - Parkeerkosten
+
+- Millieu(zone?)
+  - Uitstood
+    - Waar heeft uitstoot invloed op?
+    - Verschil Sinds corona
+    - Vermindering door millieu zones?
+    - ten opzichte van parkeer kosten? (Vermindering?)
