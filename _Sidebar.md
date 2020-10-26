@@ -6,6 +6,8 @@
   - [Debrief](Intro#debrief)
   - [Functional Programming](Intro#functional-programming)
 
+**[Concept](Concept)**
+
 **[Survey Exercise](Survey-Exercise)**
 - [About the exercise](Survey-Exercise#about-the-exercise)
 - [Getting the Data](Survey-Exercise#getting-the-data)

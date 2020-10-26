@@ -7,6 +7,7 @@ This wiki will contain my process & research for this course.
 ## The Contents of this Wiki
 
 - [Intro](Intro)
+- [Concept](Concept) 
 - [Survey Exercise](Survey-Exercise)
   - [About the Exercise](Survey-Exercise#about-the-exercise)
   - [Getting the Data](Survey-Exercise#getting-the-data)
