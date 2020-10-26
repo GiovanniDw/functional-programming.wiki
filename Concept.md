@@ -9,12 +9,12 @@
 ## Research
 
 ### Mindmaps
-<details align="left">
+<details float="left">
   <summary><strong>Stakeholders</strong></summary>
     <img src="assets/stakeholders.jpg">
 </details>
 
-<details align="right">
+<details float="left">
   <summary><strong>Auto's in de Stad</strong></summary>
     <img src="assets/mindmap.jpg">
 </details>
