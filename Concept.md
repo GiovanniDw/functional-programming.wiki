@@ -5,14 +5,6 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
 
 ## Creating a Concept
 
-### Research
-
-- Data over parkeerplaatsen & Parkeergarages
-- Cijvers over prijzen
-- Verschil in prijzen
-- Verschillen tussen locaties
-- Verschillen in prijzen
-
 ### Mindmaps
 
 <details float="left">
@@ -33,6 +25,7 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     - Wat is de vooruitgang?
     - Verschil in steden/dorpen?
   - Parkeerkosten
+  - Capaciteit voor gehandicapten
 
 - Milieu(zone?)
   - Uitstoot
@@ -42,10 +35,19 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     - ten opzichte van parkeer kosten? (Vermindering?)
   - Aanschaf kosten door milleuzone. 
 
-### Intresting opendata.rdw.nl datasets
+### Research
 
-- [Registraties vanaf 2010](https://dev.socrata.com/foundry/opendata.rdw.nl/3qi2-dn94)
-  - Kenteken Regristraties vanaf 2010
+- Data over parkeerplaatsen & Parkeergarages
+- Cijvers over prijzen
+- Verschil in prijzen
+- Verschillen tussen locaties
+- Verschillen in prijzen
+
+### Datasets Open Parkeerdata
+> More info about datasets on [Parkeerdata](Parkeerdata.md)
+
+
+
 - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
   - GEO Data laag met Parkeer Garage locaties.    
 - [Geo Carpool](https://opendata.rdw.nl/Parkeren/GEO-Carpool/9c54-cmfx)
@@ -60,3 +62,12 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
   - De berekeningswijze waarmee het bedrag van een recht wordt bepaald. Elke gebiedsbeheerder kan zijn eigen voorgedefinieerde tarieven aanleggen.
 
 ### Research Question
+
+Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking
+
+Op welke plaats zijn parkeerplaatsen het meest toegankelijk? 
+
+Wat is de vooruitgang van betaalmethodes in een parkeergebied/faciliteit?
+
+
+
