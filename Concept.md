@@ -25,7 +25,7 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     - Wat is de vooruitgang?
     - Verschil in steden/dorpen?
   - Parkeerkosten
-  - Capaciteit voor gehandicapten
+  - Capaciteit voor gehandicapten 
 
 - Milieu(zone?)
   - Uitstoot
@@ -33,15 +33,17 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     - Verschil door corona
     - Vermindering door millieu zones?
     - ten opzichte van parkeer kosten? (Vermindering?)
-  - Aanschaf kosten door milleuzone. 
+  - Aanschaf kosten door milleuzone.
 
 ### Research
+> Hoe gaan 
 
 - Data over parkeerplaatsen & Parkeergarages
 - Cijvers over prijzen
 - Verschil in prijzen
 - Verschillen tussen locaties
 - Verschillen in prijzen
+- Verschillen in tijd nu en paar jaar geleden. 
 
 ### Datasets Open Parkeerdata
 > More info about datasets on [Parkeerdata](Parkeerdata.md)
@@ -67,7 +69,21 @@ Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking
 
 Op welke plaats zijn parkeerplaatsen het meest toegankelijk? 
 
+In welk gebied zijn de parkeerkosten het hoogst?
+
+In welke stad zijn de parkeerkosten het laagst?
+
+Heeft het aantal parkeerplaatsen invloed op de prijs? 
+
 Wat is de vooruitgang van betaalmethodes in een parkeergebied/faciliteit?
 
+In welk gebied/stad zijn de meeste oplaadpalen voor electrische auto's?
+`ChargingPointCapacity`
+
+Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen? 
 
 
+
+Welke parkeerplaatsen zijn 365 dagen per jaar open? 
+
+`OpenAllYear`
