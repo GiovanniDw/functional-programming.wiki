@@ -25,7 +25,7 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     - Wat is de vooruitgang?
     - Verschil in steden/dorpen?
   - Parkeerkosten
-  - Capaciteit voor gehandicapten 
+  - Capaciteit voor gehandicapten?
 
 - Milieu(zone?)
   - Uitstoot
@@ -47,8 +47,6 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
 
 ### Datasets Open Parkeerdata
 > More info about datasets on [Parkeerdata](Parkeerdata.md)
-
-
 
 - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
   - GEO Data laag met Parkeer Garage locaties.    

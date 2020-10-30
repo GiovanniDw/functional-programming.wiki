@@ -1,25 +1,26 @@
 # Welcome to my functional-programming wiki!
 
 > [Functional Programming](https://cmda-tt.github.io/course-20-21/courses/functional-programming/) is part of the [Tech Track](https://github.com/cmda-tt) given at [CMDA](https://github.com/cmda)  
-> This wiki will contain my process & research for this course.
+> [ - _Learn more about .this(course) && the_ **Tech Track**](https://github.com/cmda-tt/course-20-21)  
+> My process for this course is documentated here in this Wiki!
 
 ## The Contents of this Wiki
 
 ### Project
 
-- [Intro](Intro)
-- [Concept](Concept) 
+[ - Intro](Intro)  
+[ - Concept](Concept)   
 
 ### Data
 
-- [Survey Exercise](Survey-Exercise)
-  - [About the Exercise](Survey-Exercise#about-the-exercise)
-  - [Getting the Data](Survey-Exercise#getting-the-data)
-  - [Manipulate The Data](Survey-Exercise#manipulate-the-data)
+[ - **Survey Exercise**](Survey-Exercise) 
+  [   - About the Exercise](Survey-Exercise#about-the-exercise)  
+  [   - Getting the Data](Survey-Exercise#getting-the-data)  
+  [   - Manipulate The Data](Survey-Exercise#manipulate-the-data)  
 
 ### Logbook
 
-- [Logbook](Logbook)
+[ - Logbook](Logbook)
 
 
 ## Deliverables
