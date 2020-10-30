@@ -77,8 +77,6 @@ In welk gebied/stad zijn de meeste oplaadpalen voor electrische auto's?
 
 Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen? 
 
-
-
 Welke parkeerplaatsen zijn 365 dagen per jaar open? 
 
 `OpenAllYear`

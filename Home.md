@@ -1,6 +1,6 @@
 # Welcome to my functional-programming wiki!
 
-> [Functional Programming](https://cmda-tt.github.io/course-20-21/courses/functional-programming/) is part of the [Tech Track](https://github.com/cmda-tt) given at [CMDA](https://github.com/cmda), and is during Project Information Design.
+> [Functional Programming](https://cmda-tt.github.io/course-20-21/courses/functional-programming/) is part of the [Tech Track](https://github.com/cmda-tt) given at [CMDA](https://github.com/cmda), and takes place during Project Information Design.
 > [ - _Learn more about .this(course) && the_ **Tech Track**](https://github.com/cmda-tt/course-20-21)  
 > My process for this course is documentated here in this Wiki!
 
