@@ -17,7 +17,7 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     <img src="assets/mindmap.jpg">
 </details>
 
-### Intresting Subjects
+### Possible Subjects
 
 - Parkeeren
   - Garages
@@ -33,10 +33,9 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     - Verschil door corona
     - Vermindering door millieu zones?
     - ten opzichte van parkeer kosten? (Vermindering?)
-  - Aanschaf kosten door milleuzone.
+  - Opgelopen kosten door milleuzone.
 
 ### Research
-> Hoe gaan 
 
 - Data over parkeerplaatsen & Parkeergarages
 - Cijvers over prijzen
@@ -63,9 +62,7 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
 
 ### Research Question
 
-Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking
-
-Op welke plaats zijn parkeerplaatsen het meest toegankelijk? 
+Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking?
 
 In welk gebied zijn de parkeerkosten het hoogst?
 
