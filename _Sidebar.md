@@ -1,16 +1,15 @@
 ## [Home](Home)  
 
-## Project  
+### Project  
 [ - Intro](Intro)  
 [ - Concept](Concept)  
 
-## Data  
+### Data  
 [ - **Survey Exercise**](Survey-Exercise)  
-[ - About the exercise](Survey-Exercise#about-the-exercise)    
+[ - About the exercise](Survey-Exercise#about-the-exercise)  
 [ - Getting the Data](Survey-Exercise#getting-the-data)  
 [ - Manipulate The Data](Survey-Exercise#manipulate-the-data)  
 
-## Logbook    
-[ - Logbook](Logbook)  
-
+### Logbook  
+[ - Logbook](Logbook)
 <br>
