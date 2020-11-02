@@ -1,12 +1,14 @@
 ## [Home](Home)  
 
-### Project  
+## Project  
 - [Intro](Intro)  
 - [Concept](Concept)  
 
-### Data  
-- [Survey Exercise](Survey-Exercise)  
+### Documentation
+- [Survey Exercise](Survey-Exercise)
+- [Functional Programming](Functional-Programming)
 
-### Logbook  
+**Logbook**
+
 - [Logbook](Logbook)  
 
