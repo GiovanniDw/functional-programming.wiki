@@ -17,66 +17,56 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     <img src="assets/mindmap.jpg">
 </details>
 
-### Possible Subjects
-
-- Parkeeren
-  - Garages
-    - Moderner geworden?
-    - Wat is de vooruitgang?
-    - Verschil in steden/dorpen?
-  - Parkeerkosten
-  - Capaciteit voor gehandicapten?
-
-- Milieu(zone?)
-  - Uitstoot
-    - Waar heeft uitstoot invloed op?
-    - Verschil door corona
-    - Vermindering door millieu zones?
-    - ten opzichte van parkeer kosten? (Vermindering?)
-  - Opgelopen kosten door milleuzone.
 
 ### Research
 
-- Data over parkeerplaatsen & Parkeergarages
-- Cijvers over prijzen
+#### Subjects mentioned in the kick-off by `De Volkskrant`.
+
+- `opendata.rdw.nl` parkeerplaatsen & Parkeergarages
+- Cijfers over prijzen
 - Verschil in prijzen
 - Verschillen tussen locaties
 - Verschillen in prijzen
 - Verschillen in tijd nu en paar jaar geleden. 
 
+#### Intresting Subjects
+
+- `Parkeeren` `Garages` `Moderner geworden?` `Verschil in steden/dorpen` `Parkeerkosten` `Capaciteit voor gehandicapten?`
+
+- `Milieu(zone?)` `Uitstoot` `Waar heeft uitstoot invloed op?` `Verschil door corona` `Minder uitstoot door millieu zones?` `ten opzichte van parkeer kosten? (Vermindering)` `Opgelopen kosten door milleuzone.`
+
+#### Possibible research questions
+
+- Wat zijn de modernste parkeergebieden in nederland?
+  - In welk gebied/stad zijn de meeste oplaadpalen voor electrische auto's?
+  - Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen? 
+- Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking?
+- Wat zijn de beste momenten om in een stad te parkeren? 
+  - Welke parkeerplaatsen zijn 365 dagen per jaar open? 
+  - Welke dagen is het goedkoopst/duurte om in de stad te parkeren?
+  - Wat zijn de parkeerkosten op een feestdag? 
+- Heeft het aantal parkeerplaatsen invloed op de prijs?
+
+#### Final Research Question
+
+- **Op welke speciale dag kun je het beste in de stad parkeren?**
+
 ### Datasets Open Parkeerdata
+
 > More info about datasets on [Parkeerdata](Parkeerdata.md)
 
-- [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
-  - GEO Data laag met Parkeer Garage locaties.    
-- [Geo Carpool](https://opendata.rdw.nl/Parkeren/GEO-Carpool/9c54-cmfx)
-  - GEO Data laag met Carpool locaties.
-- [GEO PenR](https://opendata.rdw.nl/Parkeren/GEO-PenR/6wzd-evwu)
-  - GEO Data laag met Park en Ride locaties.
-- [Open Data Parkeren: GEBIED REGELING](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED-REGELING/qtex-qwd8)
-  - Regeling of regelingen die op een gebied van toepassing zijn. Op een bepaald moment is op één gebied maar één regeling van toepassing, maar de regeling die van toepassing is op een gebied, kan periodiek veranderen`
-- [Open Data Parkeren: GEBRUIKSDOEL](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)
-  - Een voertuiggerelateerde gereguleerde bestemming van een gebied. Voorbeelden: betaald parkeren, vergunning, blauwe zone, etc.
-- [Open Data Parkeren: TARIEFBEREKENING](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)
-  - De berekeningswijze waarmee het bedrag van een recht wordt bepaald. Elke gebiedsbeheerder kan zijn eigen voorgedefinieerde tarieven aanleggen.
+#### The data I need
 
-### Research Question
+Endpoint: Speciale Dag
+```html
+https://opendata.rdw.nl/resource/hpi4-mynq.json
+```
 
-Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking?
+`AreaManagerId`
 
-In welk gebied zijn de parkeerkosten het hoogst?
+`DateSpecialDay`
 
-In welke stad zijn de parkeerkosten het laagst?
+`NameSpecialDay`
 
-Heeft het aantal parkeerplaatsen invloed op de prijs? 
 
-Wat is de vooruitgang van betaalmethodes in een parkeergebied/faciliteit?
-
-In welk gebied/stad zijn de meeste oplaadpalen voor electrische auto's?
-`ChargingPointCapacity`
-
-Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen? 
-
-Welke parkeerplaatsen zijn 365 dagen per jaar open? 
-
-`OpenAllYear`
+Endpoint: Parking Open

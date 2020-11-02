@@ -1,5 +1,18 @@
 # Open Data Parkeren
 
+- [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
+  - GEO Data laag met Parkeer Garage locaties.    
+- [Geo Carpool](https://opendata.rdw.nl/Parkeren/GEO-Carpool/9c54-cmfx)
+  - GEO Data laag met Carpool locaties.
+- [GEO PenR](https://opendata.rdw.nl/Parkeren/GEO-PenR/6wzd-evwu)
+  - GEO Data laag met Park en Ride locaties.
+- [Open Data Parkeren: GEBIED REGELING](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED-REGELING/qtex-qwd8)
+  - Regeling of regelingen die op een gebied van toepassing zijn. Op een bepaald moment is op één gebied maar één regeling van toepassing, maar de regeling die van toepassing is op een gebied, kan periodiek veranderen`
+- [Open Data Parkeren: GEBRUIKSDOEL](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBRUIKSDOEL/qidm-7mkf)
+  - Een voertuiggerelateerde gereguleerde bestemming van een gebied. Voorbeelden: betaald parkeren, vergunning, blauwe zone, etc.
+- [Open Data Parkeren: TARIEFBEREKENING](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFBEREKENING/nfzq-8g7y)
+  - De berekeningswijze waarmee het bedrag van een recht wordt bepaald. Elke gebiedsbeheerder kan zijn eigen voorgedefinieerde tarieven aanleggen.
+
 ## Gebied
 
 Een benoemde ruimte met een gebruiksdoel waar een voertuig zich onder condities kan begeven of bevinden.
@@ -15,7 +28,6 @@ Tabel met informatie over de beheerder van de gebied- en verblijfsinformatie van
 Een voertuiggerelateerde gereguleerde bestemming van een gebied. Voorbeelden: betaald parkeren, vergunning parkeren, blauwe zone, etc.
 [https://opendata.rdw.nl/resource/qidm-7mkf.json](https://opendata.rdw.nl/resource/qidm-7mkf.json)
 
-## **Kolommen in deze dataset**
 
 ## SPECIFICATIES PARKEERGEBIED
 
