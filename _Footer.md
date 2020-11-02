@@ -11,7 +11,5 @@
     <a href="https://github.com/GiovanniDw/frontend-applications/wiki">
       Frontend Applications
     </a>
-    </br>
-    <sup>given during Project Information Design <a href="https://github.com/cmda">@CMDA⤴︎</a></sup>
   </p>
   </div>
