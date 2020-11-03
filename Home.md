@@ -16,9 +16,10 @@
 - [Survey Exercise](Survey-Exercise)  
 - [Functional Programming](Functional-Programming)
 
-### Logbook
+### Other
 
 - [Logbook](Logbook)
+- [Feedback](Feedback)
 
 ## Deliverables
 

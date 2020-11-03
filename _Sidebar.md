@@ -8,6 +8,6 @@
 - [Survey Exercise](Survey-Exercise)
 - [Functional Programming](Functional-Programming)
 
-### Logbook  
-- [Logbook](Logbook)  
-
+### Other  
+- [Logbook](Logbook)
+- [Feedback](Feedback)
