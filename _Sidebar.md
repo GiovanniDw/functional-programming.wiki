@@ -1,6 +1,6 @@
 ## [Home](Home)  
 
-## Project  
+### Project  
 - [Intro](Intro)  
 - [Concept](Concept)  
 
@@ -8,7 +8,6 @@
 - [Survey Exercise](Survey-Exercise)
 - [Functional Programming](Functional-Programming)
 
-**Logbook**
-
+### Logbook  
 - [Logbook](Logbook)  
 
