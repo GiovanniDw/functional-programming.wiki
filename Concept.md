@@ -7,16 +7,9 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
 
 ### Mindmaps
 
-<details float="left">
-  <summary>Stakeholders</summary>
-    <img src="assets/stakeholders.jpg">
-</details>
-
-<details float="left">
-  <summary>Auto's in de Stad</summary>
-    <img src="assets/mindmap.jpg">
-</details>
-
+| Stageholders  | Second Header |
+| ------------- | ------------- |
+| ![Content Cell](assets/stakeholders.jpg)  | ![Content Cell](assets/mindmap.jpg)  |
 
 ### Research
 
