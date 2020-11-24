@@ -17,10 +17,6 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
     <img src="assets/mindmap.jpg">
 </details>
 
-
-
-
-
 ### Research
 
 #### Subjects mentioned in the kick-off by `De Volkskrant`.
@@ -34,15 +30,15 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
 
 #### Intresting Subjects
 
-- `Parkeeren` `Garages` `Moderner geworden?` `Verschil in steden/dorpen` `Parkeerkosten` `Capaciteit voor gehandicapten?`
+- `Parkeeren` `Garages` `Betaal mogelijkheden` `Tab & Go` `Moderner geworden?` `Verschil in steden/dorpen` `Parkeerkosten` `Capaciteit voor gehandicapten?`
 
-- `Milieu(zone?)` `Uitstoot` `Waar heeft uitstoot invloed op?` `Verschil door corona` `Minder uitstoot door millieu zones?` `ten opzichte van parkeer kosten? (Vermindering)` `Opgelopen kosten door milleuzone.`
+- `Milieu(zone?)` `Uitstoot` `Verschil in uitstoot door corona` `Minder uitstoot door millieu zones?` `Verschil parkeerkosten?` `Opgelopen kosten door milleuzone.`
 
-#### Possibible research questions
+#### Possibible Research Questions
 
 - Wat zijn de modernste parkeergebieden in nederland?
   - In welk gebied/stad zijn de meeste oplaadpalen voor electrische auto's?
-  - Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen? 
+  - Bij welke parkeerplaatsen kan je alleen met je pinpas naar binnen?
 - Welke parkeerplaatsen zijn het beste toegankelijk voor mensen met een beperking?
 - Wat zijn de beste momenten om in een stad te parkeren? 
   - Welke parkeerplaatsen zijn 365 dagen per jaar open? 
@@ -50,9 +46,12 @@ Find these insignts by exploring the datasets provided by [opendata.rdw.nl](http
   - Wat zijn de parkeerkosten op een feestdag? 
 - Heeft het aantal parkeerplaatsen invloed op de prijs?
 
-#### Final Research Question
+#### Intresting Research Question
 
-> ```Op welke speciale dag kun je het beste in een stad parkeren?```
+- Op welke speciale dag kun je het beste in een stad parkeren?
+- Op welke parkeerplaats kan je 
+
+
 
 ### Datasets Open Parkeerdata
 
